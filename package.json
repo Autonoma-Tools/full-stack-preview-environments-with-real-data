@@ -1,0 +1,15 @@
+{
+  "name": "full-stack-preview-environments-with-real-data",
+  "version": "0.1.0",
+  "description": "A multi-tenant SaaS factory definition for the Autonoma Environment Factory SDK, demonstrating production-shaped seeding with anonymization and foreign-key references.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@autonoma/factory": "^0.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.11.0"
+  }
+}
